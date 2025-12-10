@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "sgmeks",
+  "version": "${version}",
+  "name": "sgme",
+  "description": "A mod with a SGME block using polymer!!!",
+  "authors": [
+    "Zekiu",
+    "selnov"
+  ],
+  "contact": {
+    "website": "https://zekiu.xyz",
+    "repo": "https://github.com/Zekiu/WlodzimiersBlocks"
+  },
+  "license": "LGPL-3.0",
+  "icon": "assets/sgme/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.sgme.sgme.sgme"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "polymer-core": "*",
+    "minecraft": ">=${minecraft_version}"
+  }
+}

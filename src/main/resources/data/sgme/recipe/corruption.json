@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#*",
+    "*#"
+  ],
+  "key": {
+    "#": "minecraft:black_wool",
+    "*": "minecraft:purple_wool"
+  },
+  "result": {
+    "count": 4,
+    "id": "sgme:corruption"
+  }
+}

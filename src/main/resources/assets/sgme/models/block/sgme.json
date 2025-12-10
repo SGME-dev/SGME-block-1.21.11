@@ -1,0 +1,6 @@
+{
+  "parent": "sgme:block/template_kitchen_tiles",
+  "textures": {
+    "tiles": "sgme:block/sgme"
+  }
+}
